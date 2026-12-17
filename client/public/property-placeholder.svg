@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dbeafe"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="700" fill="url(#g)"/>
+  <circle cx="980" cy="130" r="75" fill="#fff" opacity=".65"/>
+  <path d="M0 520 Q260 430 520 520 T1200 500 V700 H0Z" fill="#bfdbd2"/>
+  <path d="M300 390 600 170 900 390V610H300Z" fill="#fff" stroke="#64748b" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M245 400 600 130 955 400" fill="none" stroke="#1e3a5f" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="535" y="440" width="130" height="170" rx="8" fill="#93c5fd" stroke="#64748b" stroke-width="10"/>
+  <rect x="360" y="420" width="115" height="105" rx="6" fill="#bae6fd" stroke="#64748b" stroke-width="10"/>
+  <rect x="725" y="420" width="115" height="105" rx="6" fill="#bae6fd" stroke="#64748b" stroke-width="10"/>
+  <text x="600" y="660" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#1e3a5f">PROPERTY IMAGE</text>
+</svg>
