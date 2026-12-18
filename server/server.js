@@ -16,7 +16,7 @@ const httpServer = http.createServer(app);
 
 const io = new Server(httpServer, {
     cors: {
-        origin: "http://localhost:5173",
+        origin: "https://v1gfd8wd-5173.inc1.devtunnels.ms/",
         methods: ["GET", "POST", "PATCH"],
         credentials: true
     }

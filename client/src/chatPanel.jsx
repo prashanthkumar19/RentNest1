@@ -248,6 +248,13 @@ export default function ChatPanel({ token, user }) {
 
   return (
     <section className="rentnest-chat">
+    <button
+  type="button"
+  className="back-to-properties"
+  onClick={() => window.location.href = '/'}
+>
+  ← Back to Properties
+</button>
       <div className="chat-heading">
         <div>
           <h2>Messages</h2>
